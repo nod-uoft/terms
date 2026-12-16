@@ -117,10 +117,10 @@ GIT
 
 GIT
   remote: https://github.com/shanti-uva/terms_engine.git
-  revision: d361eaa76f899253374092751a24bb4ffa8621e2
-  tag: v2.2.7
+  revision: 77448c3e2cfa3877d89effed0791d9149f0a8b0e
+  tag: v2.2.8
   specs:
-    terms_engine (2.2.7)
+    terms_engine (2.2.8)
       ruby-openai
       sprockets-rails
 
@@ -603,7 +603,7 @@ DEPENDENCIES
   shanti_integration (= 3.7.3)!
   spawnling
   subjects_integration (= 0.3.9)!
-  terms_engine (= 2.2.7)!
+  terms_engine (= 2.2.8)!
   terms_integration (= 0.1.1)!
   tinymce-rails
   tzinfo-data
